@@ -1,5 +1,7 @@
 # Termal Hyperidentities of BCI-Algebras and BCH-Algebras
 
+[![unsolved-science PR #4871](https://img.shields.io/badge/unsolved--science-PR%20%234871-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4871)
+
 Complete formal resolution of Open Problem (4) from Kiyoshi Iséki, *"Structures of BCI and Open Problems"*, *RIMS Kôkyûroku* Vol. 1366 (Kyoto University, April 2004), pp. 82–90 (restated as Problem 14 in Yu. M. Movsisyan, *"Hyperidentities and Related Concepts, II"*, *Armenian Journal of Mathematics*, Vol. 10, No. 4, 2018, p. 63), for the classes of **BCI-algebras** and **BCH-algebras**, together with the exact unary characterization for **BCK-algebras** and **BCC-algebras**.
 
 ## Main Results
