@@ -1,0 +1,16 @@
+{
+  "title": "Termal Hyperidentities of BCI-Algebras and BCH-Algebras",
+  "description": "Complete formal resolution of Open Problem (4) from Kiyoshi Iséki, \"Structures of BCI and Open Problems\", RIMS Kôkyûroku Vol. 1366 (Kyoto University, April 2004), pp. 82–90 (restated as Problem 14 in Yu. M. Movsisyan, \"Hyperidentities and Related Concepts, II\", Armenian Journal of Mathematics, Vol. 10, No. 4, 2018, p. 63), for the classes of BCI-algebras and BCH-algebras, together with the exact unary characterization for BCK-algebras and BCC-algebras.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
